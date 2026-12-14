@@ -5,7 +5,7 @@
 class Heimdall < Formula
   desc ""
   homepage "https://github.com/yodamad/heimdall"
-  version "0.10.0"
+  version "0.11.0"
   license "MIT"
 
   depends_on "git"
@@ -13,16 +13,16 @@ class Heimdall < Formula
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/yodamad/heimdall/releases/download/v0.10.0/heimdall_Darwin_x86_64.tar.gz"
-      sha256 "780798265159f2dc5997c9abd0a3a194097cd80d9f5d7d291bf1823a92b59b34"
+      url "https://github.com/yodamad/heimdall/releases/download/v0.11.0/heimdall_Darwin_x86_64.tar.gz"
+      sha256 "cabe00a7c457505c012a6271fba5e1fbf7ec60575006aed1143948c234121dd3"
 
       define_method(:install) do
         bin.install "heimdall"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/yodamad/heimdall/releases/download/v0.10.0/heimdall_Darwin_arm64.tar.gz"
-      sha256 "29d121cfee1e2ceb89607fff9c3406f052872dfcc3ae5609899ad435d16afcfd"
+      url "https://github.com/yodamad/heimdall/releases/download/v0.11.0/heimdall_Darwin_arm64.tar.gz"
+      sha256 "f78f119e7ccb5f444a58da57aac311f6585c879abd59832d4355b9f43ba9b245"
 
       define_method(:install) do
         bin.install "heimdall"
@@ -32,15 +32,15 @@ class Heimdall < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/yodamad/heimdall/releases/download/v0.10.0/heimdall_Linux_x86_64.tar.gz"
-      sha256 "65e4b3347d264e083b12fde6fd42bc1e68a433537cb4bde70feeba7b14b6325d"
+      url "https://github.com/yodamad/heimdall/releases/download/v0.11.0/heimdall_Linux_x86_64.tar.gz"
+      sha256 "e194e3c67d34572c01f9bb10bff163261f1f62f82c3e0d6a7e89a393c9ca2256"
       define_method(:install) do
         bin.install "heimdall"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/yodamad/heimdall/releases/download/v0.10.0/heimdall_Linux_arm64.tar.gz"
-      sha256 "a8992a71046ba8c2f18489949ca70d94aafbbca7c01ad044a32ab2a90b4536b8"
+      url "https://github.com/yodamad/heimdall/releases/download/v0.11.0/heimdall_Linux_arm64.tar.gz"
+      sha256 "3b895e8a302afbd50e24a6ef23d1f6f63c480687ae4524615405e4542485b083"
       define_method(:install) do
         bin.install "heimdall"
       end
